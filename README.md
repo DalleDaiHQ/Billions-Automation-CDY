@@ -1,4 +1,4 @@
-# Billions Network BOT - Automation by Cryptodai
+# Billions Network BOT - Automation by DalleDai
 
 Automate your **daily reward claiming** on Billions.Network using multiple accounts with proxy rotation. Built for beginners with step-by-step usage.
 
@@ -37,7 +37,7 @@ Automate your **daily reward claiming** on Billions.Network using multiple accou
 1. **Clone this repository:**
 
 ```bash
-git clone https://github.com/DalleDai/Billions-Automation-CDY.git
+git clone https://github.com/DalleDaiHQ/Billions-Automation-CDY.git
 ```
 
 2. **Navigate into folder:**
@@ -100,7 +100,7 @@ The bot will loop through all accounts, check status, and claim daily rewards.
 ---
 ## Happy Farming! 🚀🌾
 
-*Brought to you by [CryptoDai3](https://t.me/cryptodai3) X [YetiDAO](https://t.me/YetiDAO)*
+*Brought to you by [DalleDai](https://t.me/dalle_dai) X [YetiDAO](https://t.me/YetiDAO)*
 
 ---
 
